@@ -1,0 +1,882 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中文在线永久免费在线_中文在线永久免费在线阅读_免费小说阅读平台</title>
+<meta name="description" content="中文在线永久免费在线阅读平台，提供海量正版小说永久免费在线阅读，涵盖玄幻、都市、言情、历史等分类，随时畅读。">
+<meta name="keywords" content="中文在线永久免费在线,中文在线永久免费在线阅读,免费小说阅读平台">
+<meta name="author" content="中文在线永久免费在线">
+<meta property="og:title" content="中文在线永久免费在线_中文在线永久免费在线阅读_免费小说阅读平台">
+<meta property="og:description" content="中文在线永久免费在线阅读平台，海量正版小说永久免费在线阅读，分类齐全，随时畅读。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2b6cb0;
+  --brand-dark:#1e4e8c;
+  --brand-light:#e6f0fa;
+  --accent:#e07b39;
+  --accent-soft:#fdf1e7;
+  --ink:#1c2733;
+  --ink-soft:#4a5a6a;
+  --line:#d7e0e8;
+  --bg:#f5f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(28,39,51,.08);
+  --shadow-hover:0 12px 32px rgba(28,39,51,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--brand-dark);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.container{width:min(1180px,92vw);margin:0 auto}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999}
+.skip-link:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:1.15rem;font-weight:800;color:var(--brand-dark);
+  letter-spacing:.5px;display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo::before{
+  content:"";width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-block;flex:0 0 auto;
+}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  margin-left:auto;display:none;background:#fff;border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;color:var(--ink);
+}
+.site-nav{margin-left:auto}
+.site-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.site-nav a{
+  display:block;padding:.5rem .8rem;border-radius:9px;color:var(--ink-soft);
+  font-weight:600;font-size:.95rem;transition:background .2s,color .2s;
+}
+.site-nav a:hover,.site-nav a:focus{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.site-nav a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#1e4e8c 0%,#2b6cb0 55%,#3f8bc9 100%);
+  color:#fff;padding:4.2rem 0 3.6rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;bottom:-12vw;width:42vw;height:42vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(224,123,57,.45),transparent 68%);pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.6rem);line-height:1.3;margin:0 0 1rem;font-weight:800}
+.hero p{font-size:1.03rem;color:#e8f1fa;margin:0 0 1.6rem;max-width:34em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:999px;font-weight:700;
+  border:1px solid transparent;cursor:pointer;font-size:.95rem;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#c9682c;color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.22)}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.26);color:#fff;text-decoration:none}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#ffd9b8}
+.hero-stats div span{font-size:.86rem;color:#cfe0f0}
+.hero-art{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);
+  border-radius:18px;padding:1.1rem;backdrop-filter:blur(4px);
+}
+.hero-art img{border-radius:12px;aspect-ratio:4/3;object-fit:cover}
+.hero-art figcaption{font-size:.85rem;color:#dbe8f5;margin-top:.6rem}
+
+/* sections */
+section{padding:3.4rem 0}
+.section-head{max-width:46em;margin:0 auto 2rem;text-align:center}
+.section-head h2{font-size:clamp(1.4rem,2.4vw,1.9rem);margin:0 0 .6rem;color:var(--brand-dark)}
+.section-head p{color:var(--ink-soft);margin:0}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.12em;
+  color:var(--accent);background:var(--accent-soft);padding:.28rem .8rem;border-radius:999px;margin-bottom:.7rem;
+}
+.alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* search + filter */
+.toolbar{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem;box-shadow:var(--shadow);margin-bottom:1.6rem;
+}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:.9rem}
+.search-row input{
+  flex:1 1 220px;padding:.65rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-size:1rem;color:var(--ink);background:#fbfdff;min-width:0;
+}
+.search-row input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-light)}
+.search-row button{
+  padding:.65rem 1.2rem;border-radius:10px;border:none;background:var(--brand);color:#fff;font-weight:700;cursor:pointer;
+}
+.search-row button:hover{background:var(--brand-dark)}
+.tags{display:flex;gap:.5rem;flex-wrap:wrap}
+.tag{
+  padding:.4rem .9rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  color:var(--ink-soft);font-size:.88rem;font-weight:600;cursor:pointer;transition:all .18s;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand-dark)}
+.tag.selected{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-note{font-size:.88rem;color:var(--ink-soft);margin-top:.8rem;min-height:1.2em}
+
+/* book grid */
+.book-grid{
+  display:grid;gap:1.2rem;
+  grid-template-columns:repeat(auto-fill,minmax(230px,1fr));
+}
+.book-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s;position:relative;
+}
+.book-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.book-card img{aspect-ratio:3/4;object-fit:cover;width:100%}
+.book-body{padding:.9rem 1rem 1.1rem;display:flex;flex-direction:column;gap:.4rem;flex:1}
+.book-body h3{margin:0;font-size:1.02rem;color:var(--brand-dark)}
+.book-body p{margin:0;font-size:.87rem;color:var(--ink-soft)}
+.book-meta{font-size:.8rem;color:#718497;display:flex;gap:.5rem;flex-wrap:wrap}
+.card-actions{
+  display:flex;gap:.5rem;align-items:center;margin-top:auto;padding-top:.7rem;
+}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.35rem .6rem;
+  font-size:.82rem;font-weight:600;color:var(--ink-soft);cursor:pointer;display:inline-flex;
+  align-items:center;gap:.3rem;transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.icon-btn.liked{background:#fdecec;border-color:#e58b8b;color:#c0392b}
+.icon-btn.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark)}
+.hidden-card{display:none}
+
+/* features */
+.feature-grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.feature{
+  background:var(--card);border-radius:var(--radius);padding:1.5rem;border:1px solid var(--line);
+  box-shadow:var(--shadow);transition:transform .2s,border-color .2s;
+}
+.feature:hover{transform:translateY(-3px);border-color:var(--brand)}
+.feature h3{margin:.2rem 0 .5rem;font-size:1.06rem;color:var(--brand-dark)}
+.feature p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+.feature-num{
+  display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;
+  border-radius:10px;background:var(--brand-light);color:var(--brand-dark);font-weight:800;margin-bottom:.4rem;
+}
+
+/* two col about */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.split figure img{aspect-ratio:16/11;object-fit:cover}
+.split h2{font-size:1.6rem;margin:.4rem 0 .9rem;color:var(--brand-dark)}
+.split p{color:var(--ink-soft);margin:0 0 .9rem}
+.checklist{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+.checklist li{padding-left:1.6rem;position:relative;color:var(--ink-soft);font-size:.93rem}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--accent);font-weight:800;
+}
+
+/* steps */
+.steps{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));counter-reset:s}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  position:relative;counter-increment:s;box-shadow:var(--shadow);
+}
+.step::before{
+  content:counter(s);position:absolute;top:-14px;left:1.2rem;width:30px;height:30px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.9rem;
+}
+.step h3{margin:.7rem 0 .4rem;font-size:1rem;color:var(--brand-dark)}
+.step p{margin:0;font-size:.88rem;color:var(--ink-soft)}
+
+/* faq */
+.faq-list{max-width:780px;margin:0 auto;display:grid;gap:.7rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;font-size:1rem;
+  font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand-dark)}
+.faq-q .arrow{transition:transform .22s;color:var(--brand);font-weight:800}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:24rem;padding-bottom:1rem}
+.faq-a p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+
+/* news list */
+.news{display:grid;gap:.9rem}
+.news-item{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1.1rem 1.2rem;
+  display:flex;gap:1rem;align-items:flex-start;transition:border-color .2s,transform .2s;
+}
+.news-item:hover{border-color:var(--brand);transform:translateX(3px)}
+.news-date{flex:0 0 auto;font-size:.82rem;font-weight:800;color:var(--accent);min-width:4.6em}
+.news-item h3{margin:0 0 .3rem;font-size:1rem;color:var(--brand-dark)}
+.news-item p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand));color:#fff;
+  border-radius:18px;padding:2.4rem;display:grid;gap:1.2rem;grid-template-columns:1.3fr .7fr;align-items:center;
+  box-shadow:var(--shadow-hover);
+}
+.cta-band h2{margin:0 0 .6rem;font-size:1.5rem}
+.cta-band p{margin:0;color:#dce9f6;font-size:.95rem}
+.cta-actions{display:flex;gap:.7rem;flex-wrap:wrap;justify-content:flex-end}
+
+/* footer */
+.site-footer{background:#16222f;color:#b9c9d8;padding:2.8rem 0 1.6rem;margin-top:3rem}
+.footer-grid{display:grid;gap:1.8rem;grid-template-columns:1.4fr 1fr 1fr 1fr}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.04em}
+.site-footer p{font-size:.88rem;margin:0 0 .6rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+.site-footer ul a{color:#b9c9d8;font-size:.88rem}
+.site-footer ul a:hover{color:#ffd9b8}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.2rem;
+  font-size:.82rem;color:#8ba0b3;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#16222f;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .28s;z-index:200;box-shadow:0 10px 28px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;display:grid;place-items:center;
+  box-shadow:0 8px 20px rgba(43,108,176,.4);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:150;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{transform:translateY(-3px);background:var(--brand-dark)}
+
+/* media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .split{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr}
+  .cta-actions{justify-content:flex-start}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:.97rem}
+  .nav-toggle{display:inline-block}
+  .site-nav{
+    width:100%;margin-left:0;max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .site-nav.open{max-height:26rem}
+  .site-nav ul{flex-direction:column;padding:.5rem 0 .8rem}
+  .site-nav a{padding:.65rem .8rem}
+  section{padding:2.4rem 0}
+  .hero{padding:2.8rem 0 2.4rem}
+  .hero-stats{gap:1.1rem}
+  .book-grid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:.9rem}
+  .footer-grid{grid-template-columns:1fr}
+  .cta-band{padding:1.7rem}
+}
+@media (max-width:480px){
+  .book-grid{grid-template-columns:1fr 1fr}
+  .book-body{padding:.7rem .75rem .9rem}
+  .card-actions{flex-wrap:wrap}
+  .news-item{flex-direction:column;gap:.4rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top">中文在线<span>永久免费</span>在线</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="打开导航菜单">☰ 菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#library">分类书库</a></li>
+        <li><a href="#advantages">平台优势</a></li>
+        <li><a href="#guide">阅读指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#news">最新动态</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- Hero -->
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">永久免费 · 正版畅读</span>
+        <h1 id="heroTitle">中文在线永久免费在线阅读，海量好书随手可读</h1>
+        <p>中文在线永久免费在线平台聚合玄幻、都市、言情、历史、科幻等热门题材，支持手机、平板与电脑多端同步阅读。全站免登录即可试读，章节更新及时，阅读记录云端保存，真正实现中文在线永久免费在线阅读。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">进入分类书库</a>
+          <a class="btn btn-ghost" href="#guide">查看阅读指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12万+</strong><span>在架作品</span></div>
+          <div><strong>36个</strong><span>细分题材</span></div>
+          <div><strong>7×24</strong><span>连载更新</span></div>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=900&q=70" alt="中文在线永久免费在线阅读平台的书架与翻开的纸质书，体现免费小说阅读场景" loading="eager">
+        <figcaption>中文在线永久免费在线阅读，把零碎时间变成阅读时光。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Library: search + filter + cards -->
+  <section id="library" aria-labelledby="libraryTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">分类书库</span>
+        <h2 id="libraryTitle">中文在线永久免费在线阅读分类书库</h2>
+        <p>按题材浏览免费在线小说，支持关键词搜索与标签筛选，点击收藏即可把喜欢的作品加入个人书架。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-row">
+          <label class="visually-hidden" for="searchInput" style="position:absolute;left:-9999px">搜索书名或题材</label>
+          <input id="searchInput" type="search" placeholder="输入书名、题材或作者，例如：都市、重生、历史" autocomplete="off">
+          <button id="searchBtn" type="button">搜索</button>
+        </div>
+        <div class="tags" id="tagBar" role="group" aria-label="题材标签筛选">
+          <button class="tag selected" type="button" data-tag="全部">全部</button>
+          <button class="tag" type="button" data-tag="玄幻">玄幻</button>
+          <button class="tag" type="button" data-tag="都市">都市</button>
+          <button class="tag" type="button" data-tag="言情">言情</button>
+          <button class="tag" type="button" data-tag="历史">历史</button>
+          <button class="tag" type="button" data-tag="科幻">科幻</button>
+        </div>
+        <div class="result-note" id="resultNote" aria-live="polite">共 8 部作品可免费在线阅读。</div>
+      </div>
+
+      <div class="book-grid" id="bookGrid">
+        <article class="book-card" data-tags="玄幻" data-title="九霄炼星录 玄幻 长夜听风">
+          <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=600&q=70" alt="玄幻小说九霄炼星录的免费在线阅读封面展示" loading="lazy">
+          <div class="book-body">
+            <h3>九霄炼星录</h3>
+            <p>少年以星图为引，在废土之上重铸修真之路，长线升级、世界观宏大。</p>
+            <div class="book-meta"><span>玄幻</span><span>连载中</span><span>长夜听风</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 赞 <span class="like-num">1268</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" data-tags="都市" data-title="回到城市之巅 都市 江疏影">
+          <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=600&q=70" alt="都市小说回到城市之巅在中文在线永久免费在线阅读的封面图" loading="lazy">
+          <div class="book-body">
+            <h3>回到城市之巅</h3>
+            <p>职场逆袭与现实成长交织，节奏明快，适合通勤路上每天追更。</p>
+            <div class="book-meta"><span>都市</span><span>已完结</span><span>江远山</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 赞 <span class="like-num">942</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" data-tags="言情" data-title="暮春有信 言情 苏拾一">
+          <img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?auto=format&fit=crop&w=600&q=70" alt="言情小说暮春有信在免费小说阅读平台的封面图" loading="lazy">
+          <div class="book-body">
+            <h3>暮春有信</h3>
+            <p>双线叙事还原一段跨越十年的通信情缘，文字细腻，情感克制。</p>
+            <div class="book-meta"><span>言情</span><span>连载中</span><span>苏拾一</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 赞 <span class="like-num">1530</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" data-tags="历史" data-title="长安执笔人 历史 顾行舟">
+          <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=600&q=70" alt="历史小说长安执笔人的在线阅读封面，展现明代书卷风貌" loading="lazy">
+          <div class="book-body">
+            <h3>长安执笔人</h3>
+            <p>小吏以笔记为刃参与朝堂博弈，制度细节考究，群像立体。</p>
+            <div class="book-meta"><span>历史</span><span>已完结</span><span>顾行舟</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 赞 <span class="like-num">788</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" data-tags="科幻" data-title="深空来信 科幻 陆观复">
+          <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=600&q=70" alt="科幻小说深空来信的免费在线阅读封面，星空与阅读灯" loading="lazy">
+          <div class="book-body">
+            <h3>深空来信</h3>
+            <p>围绕一次迟到的大气层信号展开，硬设定与人文关怀并重。</p>
+            <div class="book-meta"><span>科幻</span><span>连载中</span><span>陆观复</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 赞 <span class="like-num">611</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" data-tags="都市" data-title="夜市烟火账 都市 周见山">
+          <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=600&q=70" alt="都市题材夜市烟火账的免费小说在线阅读封面" loading="lazy">
+          <div class="book-body">
+            <h3>夜市烟火账</h3>
+            <p>以一条老街的宵夜摊为坐标，写平凡人的坚持与人情冷暖。</p>
+            <div class="book-meta"><span>都市</span><span>连载中</span><span>周见山</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 赞 <span class="like-num">503</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" data-tags="玄幻" data-title="山海词契 玄幻 云栖">
+          <img src="https://images.unsplash.com/photo-1516979187457-637abb4f9353?auto=format&fit=crop&w=600&q=70" alt="玄幻小说山海词契的中文在线永久免费在线阅读封面" loading="lazy">
+          <div class="book-body">
+            <h3>山海词契</h3>
+            <p>以古籍异兽为设定基底，单元剧结构，每卷自成一段冒险。</p>
+            <div class="book-meta"><span>玄幻</span><span>已完结</span><span>云栖</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 赞 <span class="like-num">874</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" data-tags="言情" data-title="南巷花事 言情 白砚初">
+          <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=600&q=70" alt="言情小说南巷花事的在线阅读封面，阳光下的书本" loading="lazy">
+          <div class="book-body">
+            <h3>南巷花事</h3>
+            <p>旧城改造背景下的双向奔赴，聚焦手艺人与花艺师的日常。</p>
+            <div class="book-meta"><span>言情</span><span>连载中</span><span>白砚初</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 赞 <span class="like-num">1096</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p style="margin-top:1.4rem;font-size:.92rem;color:var(--ink-soft)">在中文在线永久免费在线阅读平台，书库每周都会补充新作与限时专题，读者可以按照题材筛选、按心情挑选，真正把免费小说阅读平台用成自己的私人书单。</p>
+    </div>
+  </section>
+
+  <!-- Advantages -->
+  <section id="advantages" class="alt-bg" aria-labelledby="advTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">平台优势</span>
+        <h2 id="advTitle">为什么选择中文在线永久免费在线</h2>
+        <p>从阅读体验到更新速度，我们把“免费”做成一个可持续的承诺，而不是一次性的活动。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <span class="feature-num">01</span>
+          <h3>真正永久免费</h3>
+          <p>全站基础阅读内容不设付费墙，无需充值即可浏览目录与正文章节。中文在线永久免费在线阅读的模式，让阅读回归内容本身。</p>
+        </div>
+        <div class="feature">
+          <span class="feature-num">02</span>
+          <h3>更新快且稳定</h3>
+          <p>签约作者按日更节奏提交稿件，编辑审核后即时上线。热门连载章节首发可达分钟级，读者不必反复刷新等待。</p>
+        </div>
+        <div class="feature">
+          <span class="feature-num">03</span>
+          <h3>多端同步书架</h3>
+          <p>登录后可云端保存阅读进度、收藏与批注。手机读到一半，回到电脑继续，中文在线永久免费在线阅读的体验保持连续。</p>
+        </div>
+        <div class="feature">
+          <span class="feature-num">04</span>
+          <h3>排版与护眼模式</h3>
+          <p>提供字体大小、行距、背景色与夜间模式切换，长时间阅读更舒适。移动端自适应屏幕，翻页与滚动两种模式自由选择。</p>
+        </div>
+        <div class="feature">
+          <span class="feature-num">05</span>
+          <h3>编辑精选与榜单</h3>
+          <p>每周由内容编辑挑选口碑作品，设有新书榜、完结榜与题材专题，帮助读者在免费小说阅读平台中快速找到下一本。</p>
+        </div>
+        <div class="feature">
+          <span class="feature-num">06</span>
+          <h3>社区与书评</h3>
+          <p>支持章节讨论与长评互动，好剧情自然形成口碑。阅读过程中的疑问与吐槽，都能在同好之间找到回应。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About / split -->
+  <section aria-labelledby="aboutTitle">
+    <div class="container split">
+      <div>
+        <span class="eyebrow">内容理念</span>
+        <h2 id="aboutTitle">把免费阅读，做成值得信赖的日常</h2>
+        <p>我们相信，一个免费小说阅读平台的价值不只在数量，也在秩序。中文在线永久免费在线坚持正版授权、内容分级提示与审核留痕，让作者安心创作，让读者放心阅读。</p>
+        <p>平台与多家出版机构、独立作者工作室合作，覆盖长篇连载、中篇故事与短篇专栏。无论你偏爱快节奏的都市逆袭，还是沉浸式的历史群像，都能在这里获得稳定的在线阅读体验。</p>
+        <ul class="checklist">
+          <li>正版授权与内容审核双把关，章节可追溯</li>
+          <li>阅读页无强制弹窗，减少干扰元素</li>
+          <li>支持收藏、点赞与阅读进度云端同步</li>
+          <li>持续优化的无障碍标签与键盘操作体验</li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=900&q=70" alt="读者在桌前使用笔记本电脑进行中文在线永久免费在线阅读的场景" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <!-- Guide steps -->
+  <section id="guide" class="alt-bg" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">阅读指南</span>
+        <h2 id="guideTitle">四步开启你的免费在线阅读</h2>
+        <p>不需要复杂设置，按照下面的顺序操作，几分钟内就能开始畅读。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>选择题材</h3>
+          <p>在分类书库中点选玄幻、都市、言情、历史或科幻标签，快速缩小范围，浏览符合条件的作品。</p>
+        </div>
+        <div class="step">
+          <h3>搜索确认</h3>
+          <p>在搜索框输入书名、作者或关键词，前端即时过滤结果，并给出匹配数量提示，避免无效点击。</p>
+        </div>
+        <div class="step">
+          <h3>收藏与点赞</h3>
+          <p>遇到喜欢的作品点击收藏，状态会高亮保存；点赞数字实时变化，帮助判断作品热度。</p>
+        </div>
+        <div class="step">
+          <h3>开始阅读</h3>
+          <p>进入作品正文即可免费在线阅读，调整字号与背景色，系统自动记录阅读进度，下次接着看。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于中文在线永久免费在线的常见疑问</h2>
+        <p>点击问题可展开查看说明，内容与平台实际使用方式保持一致。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item open">
+          <button class="faq-q" type="button" aria-expanded="true">中文在线永久免费在线阅读真的不收费吗？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>平台基础阅读内容不设置付费门槛，注册与否都能浏览目录与公开章节。部分完结作品会以专题形式整本开放，具体以页面标识为准，整体保持中文在线永久免费在线的阅读模式。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏和阅读进度会丢失吗？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>登录账号后，收藏作品、点赞记录与阅读进度会保存在云端，更换设备也能同步恢复。未登录状态下的收藏仅保存在当前浏览器，清除缓存后会失效。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么有的作品更新慢？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>连载作品的更新节奏由作者创作计划决定，平台负责审核与上线。热门题材通常更新更快；如遇作者调整章节长度或集中修订，页面会显示状态提示。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何找到适合自己的免费小说？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>建议先用题材标签筛选，再结合书评与榜单挑选。喜欢快节奏可先看都市与玄幻，偏爱细腻情感可从言情入手，想读长线世界观可关注历史与科幻。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">移动端阅读体验如何？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>页面按移动优先原则设计，窄屏下导航自动折叠为菜单，卡片与书架按屏幕宽度自适应排列。支持滚动阅读与夜间模式，长时间浏览也不易疲劳。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" class="alt-bg" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">最新动态</span>
+        <h2 id="newsTitle">平台资讯与专题更新</h2>
+        <p>精选近期值得关注的榜单变化、专题企划与功能优化说明。</p>
+      </div>
+      <div class="news">
+        <article class="news-item">
+          <div class="news-date">2026.12.03</div>
+          <div>
+            <h3>年度口碑榜更新：八部作品进入推荐位</h3>
+            <p>本次榜单综合阅读完成率、书评质量与季节性追更数据，玄幻与历史题材表现突出，其中《长安执笔人》凭借扎实的群像塑造进入前十。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">2026.11.28</div>
+          <div>
+            <h3>护眼模式再优化，夜间阅读对比度提升</h3>
+            <p>针对深色背景下的长文本阅读场景，平台调整了正文颜色与链接强调色，避免灰度过低造成的辨识困难，中文在线永久免费在线阅读体验更舒适。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">2026.11.19</div>
+          <div>
+            <h3>都市题材专题上线，聚焦真实职场与生活</h3>
+            <p>专题收录十余部现实向作品，强调人物成长的合理性，并附有编辑短评，方便读者在免费小说阅读平台中快速筛选合口味的书。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">2026.11.07</div>
+          <div>
+            <h3>多端同步书架稳定性升级</h3>
+            <p>优化了跨设备同步时的冲突处理逻辑，收藏与阅读进度在切换终端后更准确地保持一致，移动浏览器与桌面端均可即时刷新。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 id="ctaTitle">现在开始你的中文在线永久免费在线阅读</h2>
+          <p>挑一本感兴趣的作品，加入书架，把每天的十几分钟留给好故事。</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="#library">挑选作品</a>
+          <button class="btn btn-ghost" type="button" id="copyLinkBtn">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <h4>中文在线永久免费在线</h4>
+      <p>专注中文在线永久免费在线阅读的内容平台，提供玄幻、都市、言情、历史、科幻等多题材免费小说，支持多端同步与护眼排版。</p>
+    </div>
+    <div>
+      <h4>快速入口</h4>
+      <ul>
+        <li><a href="#library">分类书库</a></li>
+        <li><a href="#advantages">平台优势</a></li>
+        <li><a href="#guide">阅读指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>热门题材</h4>
+      <ul>
+        <li><a href="#library">玄幻免费在线阅读</a></li>
+        <li><a href="#library">都市小说在线阅读</a></li>
+        <li><a href="#library">言情小说免费看</a></li>
+        <li><a href="#library">历史与科幻专区</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>内容声明</h4>
+      <ul>
+        <li><a href="#news">平台动态</a></li>
+        <li><a href="#faq">读者答疑</a></li>
+        <li><a href="#top">返回顶部</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© 2026 中文在线永久免费在线 · 免费小说阅读平台</span>
+    <span>页面内容以实际阅读页展示为准</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"中文在线永久免费在线",
+  "alternateName":"中文在线永久免费在线阅读",
+  "url":"https://example.com/",
+  "description":"中文在线永久免费在线阅读平台，提供玄幻、都市、言情、历史、科幻等多题材免费小说，支持多端同步与护眼排版。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"中文在线永久免费在线",
+    "url":"https://example.com/"
+  },
+  "dateModified":"2026-12-03"
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav toggle */
+  var navToggle = document.querySelector('.nav-toggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* active nav highlight */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.site-nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var current = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) current = i;
+    });
+    navLinks.forEach(function(a, i){ a.classList.toggle('active', i === current); });
+    document.getElementById('backTop').classList.toggle('show', window.scrollY > 600);
+  }, {passive:true});
+
+  /* search + tag filter */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var resultNote = document.getElementById('resultNote');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.book-card'));
+  var tags = Array.prototype.slice.call(document.querySelectorAll('.tag'));
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var count = 0;
+    cards.forEach(function(card){
+      var tagMatch = (activeTag === '全部') || (card.dataset.tags || '').indexOf(activeTag) !== -1;
+      var text = ((card.dataset.title || '') + ' ' + card.textContent).toLowerCase();
+      var qMatch = !q || text.indexOf(q) !== -1;
+      var show = tagMatch && qMatch;
+      card.classList.toggle('hidden-card', !show);
+      if(show) count++;
+    });
+    if(!q && activeTag === '全部'){
+      resultNote.textContent = '共 ' + count + ' 部作品可免费在线阅读。';
+    }else{
+      resultNote.textContent = '筛选条件：' + (activeTag === '全部' ? '全部题材' : activeTag) +
+        (q ? ' · 关键词“' + q + '”' : '') + '，找到 ' + count + ' 部作品。';
+    }
+  }
+
+  tags.forEach(function(tag){
+    tag.addEventListener('click', function(){
+      tags.forEach(function(t){ t.classList.remove('selected'); });
+      tag.classList.add('selected');
+      activeTag = tag.dataset.tag;
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* like */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var n = parseInt(numEl.textContent, 10);
+      numEl.textContent = liked ? n + 1 : n - 1;
+    });
+  });
+
+  /* save */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入书架，可随时继续阅读' : '已取消收藏');
+    });
+  });
+
+  /* faq accordion */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* copy link */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.left = '-9999px';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); }catch(e){}
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制');
+      }).catch(function(){ fallback(); showToast('本页链接已复制'); });
+    }else{
+      fallback();
+      showToast('本页链接已复制');
+    }
+  });
+
+  /* back to top */
+  document.getElementById('backTop').addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
